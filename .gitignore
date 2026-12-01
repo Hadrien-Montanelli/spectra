@@ -1,0 +1,21 @@
+# -------------------------
+# Generated data / outputs
+# -------------------------
+examples/images/
+
+# -------------------------
+# Python cache
+# -------------------------
+__pycache__/
+*.py[cod]
+
+# -------------------------
+# Package-specific cache
+# -------------------------
+src/spectra/__pycache__/
+src/spectra/**/*.pyc
+src/spectra/**/*.pyo
+# -------------------------
+# macOS
+# -------------------------
+.DS_Store
