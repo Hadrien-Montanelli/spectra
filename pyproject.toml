@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spectra"
+version = "0.1.0"
+description = "2D inverse scattering: Nyström forward solvers, qualitative inverse methods, and learning-based regularization."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Hadrien Montanelli" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+learning = ["torch"]
+dev = ["pytest"]
+
+[project.urls]
+Repository = "https://github.com/Hadrien-Montanelli/spectra"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
